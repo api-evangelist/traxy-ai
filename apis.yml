@@ -1,0 +1,32 @@
+aid: traxy-ai
+name: traxy
+description: 'traxy is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/traxy-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://traxy.ai
+- type: Documentation
+  url: https://docs.traxy.ai/integrations/ai-clients
+x-submission-notes: 'OWNER SUBMISSION. Contact: Ben Buaron. Category: AI GTM engine for B2B teams. Remote
+  MCP server (OAuth, Streamable HTTP): https://api.traxy.ai/api/v1/mcp . Open-source skills: https://github.com/traxy-ai/traxy-plugin
+  . Logo: https://traxy.ai/icon-512.png . traxy is an AI GTM engine for B2B teams. Connect AI assistants
+  like Claude, ChatGPT, Cursor, and Codex through our hosted OAuth remote MCP server or open-source skills
+  to find ICP-fit B2B leads and prepare LinkedIn and email outbound. Every message requires use'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 59974; https://api.traxy.ai/api/v1/mcp
+  401  0; /llms.txt 200 text/plain 21497; /api 200 html 59969
