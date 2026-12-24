@@ -64,24 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-traxy is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+traxy (traxy, inc., New York) is a B2B go-to-market platform that finds prospects through their LinkedIn activity (posts, comments, likes, profile views and competitor engagement), checks them against an ideal customer profile, enriches and researches each lead, and drafts LinkedIn and email outreach that sends from the customer's own accounts after approval. It exposes a customer Leads API and a remote OAuth MCP server (Streamable HTTP) so AI clients such as Claude, ChatGPT, Cursor and Codex can request leads, manage lists and prepare campaigns, plus open-source plugin skills on GitHub.
 
-**Areas:** Company
+**Areas:** Company · Sales · Lead Generation · B2B · LinkedIn · Outbound · Prospecting · MCP · Artificial Intelligence
 
 ## traxy on APIs.io
 
 Everything profiled for traxy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/traxy-ai/](https://apis.io/providers/traxy-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [traxy Customer REST API](https://apis.io/apis/traxy-ai/traxy-ai-customer-rest-api/) — The Customer REST API from traxy, for customer rest.
+- [traxy Lead requests API](https://apis.io/apis/traxy-ai/traxy-ai-lead-requests-api/) — The Lead requests API from traxy, for lead requests.
+- [traxy MCP API](https://apis.io/apis/traxy-ai/traxy-ai-mcp-api/) — The MCP API from traxy, for mcp.
+- [traxy MCP OAuth API](https://apis.io/apis/traxy-ai/traxy-ai-mcp-oauth-api/) — The MCP OAuth API from traxy, for mcp oauth.
+- [traxy Ordinal Audience Analytics API](https://apis.io/apis/traxy-ai/traxy-ai-ordinal-audience-analytics-api/) — The Ordinal Audience Analytics API from traxy, for ordinal audience analytics.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [traxy Agentic Access](https://apis.io/agentic-access/traxy-ai/traxy-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CustomerMeetingsFeed](https://apis.io/schemas/traxy-ai/traxy-ai-customer-meetings-feed/)
+- [CustomerMeetingsSummary](https://apis.io/schemas/traxy-ai/traxy-ai-customer-meetings-summary/)
+- [Lead](https://apis.io/schemas/traxy-ai/traxy-ai-lead/)
+- [LeadRequest](https://apis.io/schemas/traxy-ai/traxy-ai-lead-request/)
+- [PostSummary](https://apis.io/schemas/traxy-ai/traxy-ai-post-summary/)
+- [WorkspaceAccess](https://apis.io/schemas/traxy-ai/traxy-ai-workspace-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Traxy Ai Context](https://apis.io/jsonld/traxy-ai/traxy-ai-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [traxy Openapi Overlay](https://apis.io/overlays/traxy-ai/traxy-ai-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [traxy API Rules](https://apis.io/rules/traxy-ai/traxy-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [traxy Authentication](https://apis.io/security/traxy-ai/traxy-ai-authentication/)
+- [traxy Domain Security](https://apis.io/security/traxy-ai/traxy-ai-domain-security/)
+- [traxy Vulnerability Disclosure](https://apis.io/security/traxy-ai/traxy-ai-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [traxy Scopes](https://apis.io/scopes/traxy-ai/traxy-ai-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [traxy Plans Pricing](https://apis.io/plans/traxy-ai/traxy-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [traxy Rate Limits](https://apis.io/rate-limits/traxy-ai/traxy-ai-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://traxy.ai)
-- [Documentation](https://docs.traxy.ai/integrations/ai-clients)
+- [Documentation](https://docs.traxy.ai/)
+- [Getting started](https://docs.traxy.ai/quickstart)
+- [API reference](https://docs.traxy.ai/api-reference/overview)
+- [Pricing](https://traxy.ai/pricing)
+- [Sign up](https://app.traxy.ai/signup?next=%2Fhome)
+- [Support](https://traxy.ai/contact)
+- [Changelog](https://docs.traxy.ai/whats-new)
+- [Blog](https://traxy.ai/blog)
+- [Terms of service](https://traxy.ai/terms-of-service)
+- [Privacy policy](https://traxy.ai/privacy-policy)
+- [GitHub](https://github.com/traxy-ai)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/traxy-ai/](https://apis.io/providers/traxy-ai/).
+**Kin Score 69.6** — exemplar · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 52.9 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 65.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/traxy-ai/](https://apis.io/providers/traxy-ai/).
 
 ## How this profile is made
 
